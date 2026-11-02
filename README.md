@@ -1,6 +1,6 @@
 <div align="center">
 
-# hey, i'm antoine 👋
+# yo, it's antoine
 
 **full-stack dev and photographer in auckland, new zealand. kiwi and french.**
 
